@@ -9,7 +9,7 @@ Canal de descargas de aplicaciones Android propias. Cada app se publica como rel
 | **Afinador** | 1.0 | `com.mz.tuner` | 8.0+ | universal | 6,1 MB | [Afinador-1.0.apk](https://github.com/marcoszinga94/apks-android/releases/download/afinador-v1.0/Afinador-1.0.apk) |
 | **Pizarra** | 1.0 | `com.mz.pizarra` | 8.0+ | universal | 6,5 MB | [Pizarra-1.0.apk](https://github.com/marcoszinga94/apks-android/releases/download/pizarra-v1.0/Pizarra-1.0.apk) |
 | **QRLab** | 1.0 | `com.mz.qrlab` | 8.0+ | universal | 7,1 MB | [QRLab-1.0.apk](https://github.com/marcoszinga94/apks-android/releases/download/qrlab-v1.0/QRLab-1.0.apk) |
-| **LocalIA** | 1.5 | `com.local.qwen3` | 8.0+ | `arm64-v8a` | 9,8 MB | [LocalIA-1.5.apk](https://github.com/marcoszinga94/apks-android/releases/download/localia-v1.5/LocalIA-1.5.apk) |
+| **LocalIA** | 1.6 | `com.local.qwen3` | 8.0+ | `arm64-v8a` | 9,8 MB | [LocalIA-1.6.apk](https://github.com/marcoszinga94/apks-android/releases/download/localia-v1.6/LocalIA-1.6.apk) |
 
 ## Instalación
 
@@ -27,5 +27,5 @@ Los APKs están firmados con la clave de desarrollo de Android, no con una clave
 a5c8c7f4b95549b6434e2ce72e158fd5736d4e590293d40367f49a0551af47fc  Afinador-1.0.apk
 2ce8977051354694f8d006a29bea028c002be6ed391bccf7efea98447e62a224  Pizarra-1.0.apk
 5cf1d098296cef6d7cc1bb1433a87dfdd14e6437befd704b6282717ffd1c9854  QRLab-1.0.apk
-d9839157efc17b12d3b96c2f02beb067d008d3dcae3cd1eb3b5901e74f811e72  LocalIA-1.5.apk
+a177fd9d032dec32eba7aaca06a1094203b26ce1ae18afe33f76841ee91bcb66  LocalIA-1.6.apk
 ```
